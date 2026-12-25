@@ -1,0 +1,64 @@
+{
+  "palette_name": "Studio 10 Subtractive Pigment Set",
+  "source_calculator": "https://swirlpaintgame.com/color-mixing-calculator",
+  "license": "MIT",
+  "pigments": [
+    { "id": "titanium-white", "name": "Titanium White", "hex": "#F8F8F4", "group": "neutral" },
+    { "id": "ivory-black", "name": "Ivory Black", "hex": "#1B1B1D", "group": "neutral" },
+    { "id": "cadmium-yellow", "name": "Cadmium Yellow", "hex": "#F9D62E", "group": "classic-5" },
+    { "id": "cadmium-red", "name": "Cadmium Red", "hex": "#D93228", "group": "classic-5" },
+    { "id": "phthalo-blue", "name": "Phthalo Blue", "hex": "#0B5394", "group": "classic-5" },
+    { "id": "ultramarine-blue", "name": "Ultramarine Blue", "hex": "#283E9E", "group": "studio-10" },
+    { "id": "quinacridone-magenta", "name": "Quinacridone Magenta", "hex": "#C21F69", "group": "studio-10" },
+    { "id": "viridian-green", "name": "Viridian Green", "hex": "#1E7C5C", "group": "studio-10" },
+    { "id": "yellow-ochre", "name": "Yellow Ochre", "hex": "#C89535", "group": "studio-10" },
+    { "id": "burnt-umber", "name": "Burnt Umber", "hex": "#5C3A21", "group": "studio-10" }
+  ],
+  "reference_recipes": [
+    {
+      "target_name": "Natural Leaf Green",
+      "guide_url": "https://swirlpaintgame.com/what-colors-make-green",
+      "parts": [
+        { "id": "cadmium-yellow", "weight": 3 },
+        { "id": "phthalo-blue", "weight": 1 }
+      ]
+    },
+    {
+      "target_name": "Deep Ocean Teal",
+      "guide_url": "https://swirlpaintgame.com/what-colors-make-teal",
+      "parts": [
+        { "id": "phthalo-blue", "weight": 3 },
+        { "id": "cadmium-yellow", "weight": 1 },
+        { "id": "titanium-white", "weight": 1 }
+      ]
+    },
+    {
+      "target_name": "Rich Royal Purple",
+      "guide_url": "https://swirlpaintgame.com/what-colors-make-purple",
+      "parts": [
+        { "id": "ultramarine-blue", "weight": 2 },
+        { "id": "quinacridone-magenta", "weight": 2 },
+        { "id": "titanium-white", "weight": 1 }
+      ]
+    },
+    {
+      "target_name": "Warm Terracotta Brown",
+      "guide_url": "https://swirlpaintgame.com/what-colors-make-brown",
+      "parts": [
+        { "id": "cadmium-red", "weight": 2 },
+        { "id": "yellow-ochre", "weight": 2 },
+        { "id": "phthalo-blue", "weight": 1 }
+      ]
+    },
+    {
+      "target_name": "Warm Medium Skin Undertone",
+      "guide_url": "https://swirlpaintgame.com/skin-tone-color-mixing",
+      "parts": [
+        { "id": "titanium-white", "weight": 5 },
+        { "id": "yellow-ochre", "weight": 2 },
+        { "id": "cadmium-red", "weight": 1 },
+        { "id": "burnt-umber", "weight": 1 }
+      ]
+    }
+  ]
+}
