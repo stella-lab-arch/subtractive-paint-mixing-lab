@@ -1,0 +1,25 @@
+{
+  "name": "subtractive-paint-mixing-lab",
+  "version": "1.0.0",
+  "description": "Zero-dependency Kubelka-Munk subtractive paint mixing and CIE Lab Delta E (CIE76 + CIEDE2000) perceptual color matching engine in JavaScript.",
+  "type": "module",
+  "main": "src/paint-mix.js",
+  "exports": {
+    ".": "./src/paint-mix.js"
+  },
+  "scripts": {
+    "test": "node --test test/paint-mix.test.js"
+  },
+  "keywords": [
+    "color-mixing",
+    "kubelka-munk",
+    "subtractive-color",
+    "cielab",
+    "ciede2000",
+    "delta-e",
+    "paint-mixing",
+    "color-science"
+  ],
+  "homepage": "https://swirlpaintgame.com/color-mixing-calculator",
+  "license": "MIT"
+}
